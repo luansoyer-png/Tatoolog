@@ -1,0 +1,22 @@
+# Core GUI & Database
+PySide6>=6.6.0
+SQLAlchemy>=2.0.0
+bcrypt>=4.0.0
+
+# Reports & Charts
+reportlab>=4.0.0
+matplotlib>=3.8.0
+openpyxl>=3.1.0
+pillow>=10.0.0
+
+# Local Network Sync (FastAPI + Uvicorn)
+fastapi>=0.110.0
+uvicorn>=0.28.0
+python-multipart>=0.0.9
+qrcode>=7.4.2
+pydantic>=2.0.0
+starlette>=0.36.0
+
+# Packaging
+pyinstaller>=6.0.0
+

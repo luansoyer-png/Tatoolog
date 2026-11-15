@@ -1,0 +1,29 @@
+[project]
+name = "StudioManagerMobile"
+version = "1.0.0"
+description = "Aplicativo Mobile Nativo para Equipe de Estúdio de Tatuagem e Piercing"
+authors = [{ name = "Studio Manager Dev Team" }]
+dependencies = [
+    "flet>=1.1.0",
+    "httpx>=0.28.0",
+    "opencv-python-headless>=4.8.0",
+    "pillow>=10.0.0"
+]
+
+[tool.flet]
+org = "com.studiomanager"
+product = "Studio Manager"
+package = "com.studiomanager.app"
+version = "1.0.0"
+build_number = 1
+
+[tool.flet.android]
+permissions = [
+    "INTERNET",
+    "ACCESS_NETWORK_STATE",
+    "CAMERA",
+    "READ_MEDIA_IMAGES",
+    "WRITE_EXTERNAL_STORAGE"
+]
+uses_cleartext_traffic = true
+
